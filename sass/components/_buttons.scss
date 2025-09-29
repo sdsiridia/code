@@ -1,0 +1,16 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.btn {
+    color: $blue;
+}
+
+.btn-primary {
+    @include button();
+    color: white;
+
+    &:hover {
+        background-color: #ff7eb9;
+        cursor: pointer;
+    }
+}
